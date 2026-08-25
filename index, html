@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Arrow Puzzle</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+            line-height: 1.6; 
+            color: #333; 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 40px 20px; 
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 { 
+            color: #1E2638; 
+            font-size: 2.2em;
+            margin-bottom: 5px;
+            border-bottom: 2px solid #E2F0FD;
+            padding-bottom: 10px;
+        }
+        h2 { 
+            color: #0C66E4; 
+            margin-top: 30px; 
+            font-size: 1.5em;
+        }
+        h3 {
+            color: #333;
+            margin-top: 20px;
+        }
+        p { 
+            margin-bottom: 15px; 
+            color: #555;
+        }
+        ul {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a { 
+            color: #0C66E4; 
+            text-decoration: none; 
+            font-weight: 500;
+        }
+        a:hover { 
+            text-decoration: underline; 
+        }
+        .date {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .footer { 
+            margin-top: 50px; 
+            font-size: 0.9em; 
+            color: #888; 
+            border-top: 1px solid #eee; 
+            padding-top: 20px; 
+            text-align: center; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <div class="date">Last Updated: August 25, 2026</div>
+
+        <p>This Privacy Policy explains how we collect, use, and disclose information about you when you use the <strong>Arrow Puzzle</strong> mobile application (the "App").</p>
+        
+        <p>By downloading or using the App, you agree to the collection and use of information in relation to this policy. If you do not agree with this policy, please do not use the App.</p>
+
+        <h2>1. Information We Collect</h2>
+        
+        <h3>Local Game Data (No Server Collection)</h3>
+        <p>Arrow Puzzle is designed to respect your privacy. We collect and store your game progress, including your current level, earned coins, purchased skins, and settings preferences. <strong>This data is stored entirely locally on your device.</strong> We do not transmit, sync, or store this data on our servers or any external databases.</p>
+        
+        <h3>Personal Information</h3>
+        <p>We do <strong>not</strong> collect any personally identifiable information (PII) such as your name, email address, phone number, contacts, or precise geographical location.</p>
+
+        <h2>2. Third-Party Services & Advertising</h2>
+        <p>While we do not collect personal data directly, the App uses third-party services that may collect information used to identify you and to serve advertisements.</p>
+        <p>We use <strong>Google AdMob</strong> to display Banner, Interstitial, and Rewarded advertisements. These third-party ad networks may collect and use anonymous data (such as Advertising IDs, device IP addresses, device type, and app usage data) to serve personalized or non-personalized ads and for analytics purposes.</p>
+        <p>For more information on how these third parties handle your data, please review their privacy policies:</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank">Google AdMob</a></li>
+        </ul>
+
+        <h2>3. Log Data</h2>
+        <p>We want to inform you that whenever you use our App, in a case of an error in the app, we (or our third-party partners like Google Play Console) may collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics. This data is strictly used to fix bugs and improve the stability of the App.</p>
+
+        <h2>4. Data Security</h2>
+        <p>We value your trust in playing our game. Because your game progress data is stored locally on your device, it is protected by your device's operating system security. However, please remember that no method of electronic storage or transmission over the internet is 100% secure, and we cannot guarantee its absolute security.</p>
+        <p><em>Note: If you uninstall the app or clear its data, your local game progress will be permanently deleted.</em></p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to take necessary actions.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+        <p>
+            <strong>Developer:</strong> [Your Developer Name or Company Name]<br>
+            <strong>Email:</strong> <a href="mailto:your.email@example.com">[Your Email Address]</a>
+        </p>
+
+        <div class="footer">
+            &copy; 2026 Arrow Puzzle. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
